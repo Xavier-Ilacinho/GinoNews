@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545722571503",
+    "project_id": "ginonews-8c029",
+    "storage_bucket": "ginonews-8c029.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545722571503:android:75a9fcdfadc291584c991a",
+        "android_client_info": {
+          "package_name": "com.example.ginxav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1Us9p85ZQM5uStA2y5R0qQuAHBZifrHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">GinXav</string>
+
+    <!-- Add these missing strings -->
+    <string name="welcome_to_the_app">Your Welcome Message</string>
+    <string name="Descricao">Your Description</string>
+    <string name="Entar">Enter</string> <!-- Or whatever "Entar" should be, perhaps "Entrar"? -->
+
+
+    <string name="default_news_category">general</string>
+    <string name="select_category_spinner_item">Selecione uma categoria</string>
+    <string name="navigation_clicked">Navigation icon clicked</string>
+    <string name="home_selected_toast">Home selected</string>
+    <string name="profile_selected_toast">Profile selected</string>
+    <string name="favorites_selected_toast">Favorites selected</string>
+    <string name="fab_clicked_toast">FAB clicked</string>
+    <string name="default_user_name">Usuário</string>
+    <string name="greeting_format">Olá, %1$s!</string>
+    <string name="json_key_articles">articles</string>
+    <string name="json_key_title">title</string>
+    <string name="json_key_description">description</string>
+    <string name="json_value_not_available">N/A</string>
+    <string name="json_key_url_to_image">urlToImage</string>
+    <string name="json_key_url">url</string>
+    <string name="no_news_found_toast">Nenhuma notícia encontrada.</string>
+    <string name="json_parsing_error_log">JSON parsing error: </string>
+    <string name="error_processing_news_toast">Erro ao processar notícias.</string>
+    <string name="volley_error_log">Volley error: </string>
+    <string name="status_code_log">Status Code: </string>
+    <string name="error_fetching_news_toast">Erro ao buscar notícias: </string>
+    <string name="http_header_user_agent_key">User-Agent</string>
+    <string name="http_header_user_agent_value">Mozilla/5.0</string>
+    <string name="http_header_x_api_key">X-Api-Key</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="intent_extra_news_url">news_url</string>
+    <string name="image_content_description_news">Imagem da notícia</string>
+    <string name="search_hint">pesquisar</string>
+    <string name="perfil">Perfil</string>
+    <string name="sair">Sair</string>
+    <string name="login">Login</string>
+    <string name="shared_prefs_user">UserPrefs</string>
+    <string name="key_user_name">UserName</string>
+    <string name="key_user_email">UserEmail</string>
+    <string name="key_user_photo">UserPhotoUri</string>
+    <string name="hint_name">Nome</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Senha</string>
+    <string name="button_register">Registrar</string>
+    <string name="button_select_photo">Selecionar Foto de Perfil</string>
+    <string name="text_view_login_prompt">Já possui uma conta?</string>
+    <string name="text_view_login_link">Faça login aqui</string>
+    <string name="user_name_label">Nome:</string>
+    <string name="user_email_label">Email:</string>
+    <string name="change_photo_label">Mudar Foto</string>
+    <string name="save_changes_label">Salvar Alterações</string>
+    <string name="logout_label">Logout</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="profile_image_description">User profile image</string>
+    <string name="favorites_title">Favoritos</string>
+    <string name="no_favorites_message">Você ainda não tem notícias favoritas.</string>
+    <string name="add_to_favorites">Adicionar aos Favoritos</string>
+    <string name="remove_from_favorites">Remover dos Favoritos</string>
+    <string name="added_to_favorites_toast">Notícia adicionada aos favoritos!</string>
+    <string name="removed_from_favorites_toast">Notícia removida dos favoritos!</string>
+    <string name="failed_to_add_favorite_toast">Falha ao adicionar notícia aos favoritos.</string>
+    <string name="failed_to_remove_favorite_toast">Falha ao remover notícia dos favoritos.</string>
+
+    <string-array name="news_categories_array">
+        <item>Selecione uma categoria</item>
+        <item>General</item>
+        <item>Business</item>
+        <item>Technology</item>
+        <item>Entertainment</item>
+        <item>Sports</item>
+        <item>Science</item>
+        <item>Health</item>
+    </string-array>
+</resources>

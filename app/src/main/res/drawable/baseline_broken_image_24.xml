@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">  <!-- Usa a cor de controle do tema -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M21,5l-2.28,0.46 -0.32,-0.75C18.18,4.16 17.63,4 17.02,4L7.02,4c-0.61,0 -1.16,0.16 -1.4,0.71L5.28,5L3,5c-0.55,0 -1,0.45 -1,1v12c0,0.55 0.45,1 1,1h18c0.55,0 1,-0.45 1,-1L22,6c0,-0.55 -0.45,-1 -1,-1zM19.01,17L5.01,17L5.01,7h14v10zM10.01,13.83l-1.41,-1.41 -1.06,1.06L9.41,15.5l1.06,-1.06L12.92,12l-1.06,-1.06zM15,10c0,-0.83 -0.67,-1.5 -1.5,-1.5S12,9.17 12,10s0.67,1.5 1.5,1.5S15,10.83 15,10zM18.5,11.5l-2.5,-3.33 -4.5,6 -2.5,-3.33L5.5,15h13z"/>
+</vector>
