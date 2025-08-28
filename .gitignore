@@ -1,5 +1,9 @@
 *.iml
+*.log
 .gradle
+/.idea/
+    # Se a subpasta GinoNews/ dentro de GinXav/ não deve ser versionada:
+/GinoNews/
 /local.properties
 /.idea/caches
 /.idea/libraries
