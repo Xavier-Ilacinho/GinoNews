@@ -42,7 +42,7 @@ Para compilar e executar o projeto GinXav no seu ambiente de desenvolvimento, si
     1.  Crie um ficheiro `local.properties` na raiz do projeto (se ainda não existir).
     2.  Adicione a seguinte linha, substituindo `SUA_CHAVE_API_NEWSAPI` pela sua chave:
         ```properties
-        NEWS_API_KEY="SUA_CHAVE_API_NEWSAPI"
+        NEWS_API_KEY="Sua Chave API NEWSAPI"
         ```
     3.  Acesse esta chave no seu `build.gradle` (nível do módulo `app`) e defina-a como um `buildConfigField`:
         ```gradle
@@ -88,4 +88,3 @@ Se desejar contribuir para o desenvolvimento do GinXav:
 4.  Faça push para a branch (`git push origin feature/NovaFuncionalidade`).
 5.  Abra um Pull Request.
 
----
